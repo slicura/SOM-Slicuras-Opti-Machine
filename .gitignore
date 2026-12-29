@@ -1,0 +1,12 @@
+# logovi i privremeni fajlovi
+*.log
+som-istorija.tsv
+som-update.cmd
+*.tmp
+
+# lični MojStart raspored
+MojStart/config.json
+
+# dev scratch
+**/test*.ps1
+libs/

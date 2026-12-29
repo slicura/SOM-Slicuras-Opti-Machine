@@ -1,0 +1,4 @@
+F=/c/Windows/Microsoft.NET/Framework64/v4.0.30319; W=$F/WPF
+cd /c/Users/nedim/AppData/Local/Programs/MojStart && "$F/csc.exe" -nologo -target:winexe -platform:x64 -optimize -codepage:65001 -out:MojStart.exe -r:"$W/PresentationFramework.dll" -r:"$W/PresentationCore.dll" -r:"$W/WindowsBase.dll" -r:"$W/UIAutomationClient.dll" -r:"$W/UIAutomationTypes.dll" -r:"$F/System.Xaml.dll" -r:"$F/System.Web.Extensions.dll" -r:"$F/Microsoft.CSharp.dll" -r:System.Core.dll -r:System.Windows.Forms.dll -r:System.Drawing.dll -r:Microsoft.VisualBasic.dll 'C:\Users\nedim\AppData\Local\Programs\MojStart\src\MojStart.cs'
+# kopiraj svježi exe u SOM bundle (SOM ga ugrađuje i instalira jednim klikom)
+mkdir -p /c/Users/nedim/AppData/Local/Programs/SOM/MojStart && cp -f /c/Users/nedim/AppData/Local/Programs/MojStart/MojStart.exe /c/Users/nedim/AppData/Local/Programs/SOM/MojStart/MojStart.exe && echo "bundle azuriran u SOM"
